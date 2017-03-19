@@ -1,8 +1,7 @@
 ## Welcome to the **Backend-Sample-of-Product-App wiki**!
 
-This Product App is a backend sample created using _**NodeJS**_. The database of this app is _**MongoDB**_ and uses a modelling tool called _**Mongoose**_. 
-
-[[images/product-list.jpg]]
+This Product App is a backend sample created using _**NodeJS**_. The database of this app is _**MongoDB**_ and uses a modelling tool called _**Mongoose**_. <br>
+ [[images/product-list.jpg]]
 
 
 
