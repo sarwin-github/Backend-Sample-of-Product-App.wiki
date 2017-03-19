@@ -4,8 +4,7 @@ In order to check login routes: <br>
 In order to bypass authentication in login you must create a user first using this route: <br>
 _**http://localhost:8080/user/create**_
 
-[[images/add-user.jpg]]
-
+ [[Backend Sample of Product App/master/images/logo_design.png]]
 
 
 
